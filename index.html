@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data: blob:; connect-src 'self' data: blob:; worker-src 'self' blob:">
+<title>AloPatra</title>
+<link rel="stylesheet" href="vendor/pdfjs/web/pdf_viewer.css">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header id="titlebar">
+  <img class="app-mark" src="icon.svg" alt="">
+  <button id="btn-home" class="tbtn" data-icon="home" title="Home"></button>
+  <div id="tabs" role="tablist"></div>
+  <button id="btn-new-tab" class="tbtn" data-icon="plus" title="Open file (Ctrl+O)"></button>
+  <div class="drag"></div>
+  <button id="btn-command" class="cmd-pill"><span data-icon="search"></span><span>Search commands</span><kbd>Ctrl K</kbd></button>
+</header>
+
+<nav id="toolbar" aria-label="Document toolbar"></nav>
+
+<main id="workspace">
+  <aside id="sidebar" hidden>
+    <div class="side-tabs" role="tablist"></div>
+    <div id="side-body"></div>
+  </aside>
+  <section id="stage">
+    <div id="views"></div>
+    <div id="spine" title="Document map: click to jump"><div id="spine-marks"></div><div id="spine-thumb"></div></div>
+    <div id="findbar" hidden></div>
+    <div id="dock" role="toolbar" aria-label="Markup tools"></div>
+    <div id="tool-options" hidden></div>
+    <div id="player" hidden></div>
+    <div id="ruler" hidden></div>
+  </section>
+  <section id="home"></section>
+</main>
+
+<div id="menu-root"></div>
+<div id="modal-root"></div>
+<div id="toasts" aria-live="polite"></div>
+<div id="drop-hint" hidden><div>Drop PDF files to open them</div></div>
+<div id="print-root"></div>
+<script src="vendor/qpdf/qpdf.js"></script>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
