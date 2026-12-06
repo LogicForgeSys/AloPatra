@@ -14,18 +14,11 @@ Everything runs on your device. Files are never uploaded, and text recognition w
 </p>
 
 ## Download
-- **Windows 11:** [AloPatra-Setup.exe](https://github.com/LogicForgeSys/AloPatra/releases/tag/v1.0.1-win)
-- **Android:** [AloPatra.apk](https://github.com/LogicForgeSys/AloPatra/blob/main/AloPatra-source%20Android.zip) (allow "install unknown apps" when asked)
-- **iOS:** [AloPatra-iOS.zip](https://github.com/LogicForgeSys/AloPatra/blob/main/AloPatra-source%20iOS.zip) (not on the App Store; you build it once and sideload it)
-- ## iOS installation guide
-AloPatra runs on iOS as a Home Screen web app. Follow the steps in [HOW-TO-INSTALL-ON-iOS.txt](https://github.com/LogicForgeSys/AloPatra/blob/main/HOW-TO-INSTALL-ON-iOS.txt) to host the folder and add it from Safari.
+- **Windows 11:** [AloPatra-Setup.exe](https://github.com/LogicForgeSys/AloPatra/releases/latest/download/AloPatra-Setup.exe)
+- **Android:** [AloPatra.apk](https://github.com/LogicForgeSys/AloPatra/releases/latest/download/AloPatra.apk) (allow "install unknown apps" when asked)
+- **iPhone and iPad:** not on the App Store. Use the [web app](ipad/) (host it over HTTPS, then Safari > Share > Add to Home Screen) or the [native app build guide](ios/README.txt)
 
 All files are on the [Releases page](https://github.com/LogicForgeSys/AloPatra/releases/latest). These are early builds, so please report problems under Issues.
-
-### Source code downloads
-- [Windows source](AloPatra-source%20Windows.zip?raw=true)
-- [Android source](AloPatra-source%20Android.zip?raw=true)
-- [iOS source](AloPatra-source%20iOS.zip?raw=true)
 
 ## Features
 - **Mark up:** highlight, underline, strike through, pen, shapes, text boxes, notes, stamps, images

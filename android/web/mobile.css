@@ -1,0 +1,84 @@
+/* Touch layout, only active inside the Android app */
+.android body { -webkit-tap-highlight-color:transparent; height:100dvh; }
+.android #titlebar { padding:0 8px; height:48px; }
+.android .app-mark, .android .drag { display:none; }
+.android #tabs { flex:1; overflow-x:auto; scrollbar-width:none; }
+.android .tab { width:150px; min-width:120px; flex:none; height:40px; }
+.android .tab-x { min-width:32px; height:32px; }
+.android .cmd-pill { height:34px; width:38px; justify-content:center; padding:0; }
+.android .cmd-pill span:nth-of-type(2), .android .cmd-pill kbd { display:none; }
+.android .tbtn { min-width:40px; height:40px; }
+.android ::-webkit-scrollbar { width:4px; height:0; }
+.android #toolbar { height:52px; overflow-x:auto; scrollbar-width:none; padding:0 6px; }
+.android #toolbar > * { flex:none; }
+.android #toolbar :is(.opt, .grow, .sep), .android #toolbar [title^="Zoom out"], .android #toolbar [title^="Zoom in"] { display:none; }
+.android #toolbar .btn.primary { position:sticky; right:0; margin-left:auto; box-shadow:-10px 0 12px var(--panel); }
+.android #toolbar .btn.primary span, .android #btn-tools span { display:none; }
+.android #views { right:10px; }
+.android #spine { width:10px; }
+.android .pages { padding:8px 8px 110px; }
+.android .row { gap:8px; margin-bottom:10px; }
+.android #sidebar { position:absolute; z-index:30; top:0; bottom:0; left:0; width:min(300px, 86vw); box-shadow:var(--shadow); }
+.android #dock { bottom:8px; max-width:calc(100% - 16px); padding:4px 6px; }
+.android .dbtn { width:44px; height:46px; }
+.android .dbtn[data-tool=snapshot], .android .dbtn[data-tool=hand] { display:none; }
+.android #tool-options { bottom:66px; max-width:calc(100% - 16px); }
+.android .swatch { width:28px; height:28px; }
+.android #findbar { left:6px; right:16px; flex-wrap:wrap; justify-content:flex-end; }
+.android #findbar input { width:100%; }
+.android #player { flex-wrap:wrap; justify-content:center; width:calc(100% - 20px); }
+.android #player p { flex-basis:100%; order:-1; text-align:center; }
+.android .selbar { left:8px !important; right:18px; top:auto !important; bottom:74px; overflow-x:auto; gap:6px; }
+.android .selbar > * { flex:none; }
+.android .menu button { padding:11px 12px; }
+.android .menu small { display:none; }
+.android .sig-row { flex-wrap:wrap; }
+.android .sig-row input { flex-basis:100%; }
+.android .org-thumb, .android .sheet { -webkit-user-select:none; }
+.android .sheet { inset:48px 0 0; }
+.android .sheet header { flex-wrap:nowrap; overflow-x:auto; padding:8px; }
+.android .sheet header > * { flex:none; }
+.android .sheet header h2 { display:none; }
+.android .sheet footer { padding:8px; }
+.android .org-grid { grid-template-columns:repeat(auto-fill, minmax(104px, 1fr)); gap:8px; padding:12px; }
+.android .org-thumb { width:84px; height:112px; }
+.android .org-thumb img { max-width:84px; max-height:112px; }
+.android .home-inner { padding:22px 18px 40px; }
+.android .home-inner h1 { font-size:36px; }
+.android .brand { margin-bottom:20px; }
+.android .actions { grid-template-columns:1fr; margin-top:24px; }
+.android .cards { grid-template-columns:repeat(auto-fill, minmax(130px, 1fr)); gap:20px 14px; }
+.android .card-tools { opacity:1; }
+.android .side-row .tbtn { opacity:1; }
+.android #toasts { left:12px; right:12px; top:110px; align-items:center; }
+.android input, .android select, .android textarea { font-size:16px; }
+/* phones: one row that fits without scrolling; the rest lives in All tools */
+@media (max-width:599px) {
+  .android #toolbar { gap:2px; padding:0 4px; overflow:hidden; }
+  .android #toolbar :is([title="Previous page"], [title="Next page"], [title="Page layout"], [title="Page colour"], [title^="Bookmark"], [title="Theme"], [title^="Print"]) { display:none; }
+  .android #toolbar .grow { display:block; flex:1; }
+  .android #toolbar .btn.primary { position:static; margin-left:0; box-shadow:none; padding:0 11px; }
+  .android #toolbar .page-input { width:42px; }
+}
+@media (max-width:389px) {
+  .android #toolbar .tbtn { min-width:34px; padding:0 4px; }
+  .android #toolbar .page-input { width:34px; }
+  .android #toolbar .btn.primary { padding:0 9px; }
+}
+@media (min-width:800px) {
+  .android #toolbar .grow { display:block; }
+  .android #toolbar [title^="Zoom out"], .android #toolbar [title^="Zoom in"] { display:inline-flex; }
+  .android #toolbar .btn.primary span, .android #btn-tools span { display:inline; }
+  .android .actions { grid-template-columns:1fr 1fr; }
+}
+
+/* iPad */
+#exit-chip { position:fixed; z-index:9999; top:calc(env(safe-area-inset-top) + 10px); right:12px; width:44px; height:44px; border-radius:50%; border:1px solid var(--line); background:var(--panel); color:var(--text); font-size:26px; line-height:1; box-shadow:var(--shadow); display:grid; place-items:center; }
+#exit-chip[hidden] { display:none; }
+.ipad body { padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); box-sizing:border-box; }
+.ipad, .ipad body { overscroll-behavior:none; touch-action:manipulation; -webkit-text-size-adjust:100%; }
+/* iPad in portrait: icons only, so the toolbar never runs into the Save button */
+@media (min-width:800px) and (max-width:999px) {
+  .android #toolbar .btn.primary span, .android #btn-tools span { display:none; }
+  .android #toolbar { gap:2px; padding:0 6px; }
+}
