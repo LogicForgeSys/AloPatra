@@ -1,0 +1,55 @@
+{
+  "name": "alopatra",
+  "productName": "AloPatra",
+  "version": "1.0.1",
+  "description": "AloPatra, an aesthetic PDF reader and editor",
+  "author": "Arnob",
+  "license": "UNLICENSED",
+  "main": "main.js",
+  "scripts": {
+    "vendor": "node scripts/vendor.js",
+    "start": "npm run vendor && electron .",
+    "pack": "npm run vendor && electron-builder --win dir",
+    "installer": "npm run pack && makensis build/installer.nsi"
+  },
+  "devDependencies": {
+    "@fontsource-variable/figtree": "5.3.0",
+    "@fontsource-variable/newsreader": "5.3.0",
+    "@fontsource/noto-serif-bengali": "^5.3.0",
+    "@neslinesli93/qpdf-wasm": "0.3.1",
+    "@tesseract.js-data/ben": "1.0.0",
+    "@tesseract.js-data/eng": "1.0.0",
+    "electron": "45.6.1",
+    "electron-builder": "26.18.0",
+    "lucide-static": "1.87.0",
+    "pdf-lib": "1.17.1",
+    "pdfjs-dist": "4.10.38",
+    "resedit": "3.1.1",
+    "tesseract.js": "7.0.0"
+  },
+  "build": {
+    "appId": "com.arnob.alopatra",
+    "productName": "AloPatra",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "app/**/*",
+      "build/icon.png",
+      "package.json"
+    ],
+    "electronLanguages": [
+      "en-US",
+      "bn"
+    ],
+    "win": {
+      "target": [
+        "dir"
+      ],
+      "icon": "build/icon.ico"
+    }
+  }
+}
