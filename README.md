@@ -14,7 +14,7 @@ Everything runs on your device. Files are never uploaded, and text recognition w
 </p>
 
 ## Download
-- **Windows 11:** [AloPatra-Setup.exe](https://github.com/LogicForgeSys/AloPatra/blob/main/AloPatra-source%20Windows.zip)
+- **Windows 11:** [AloPatra-Setup.exe](https://github.com/LogicForgeSys/AloPatra/releases/tag/v1.0.1-win)
 - **Android:** [AloPatra.apk](https://github.com/LogicForgeSys/AloPatra/blob/main/AloPatra-source%20Android.zip) (allow "install unknown apps" when asked)
 - **iOS:** [build and install guide](https://github.com/LogicForgeSys/AloPatra/blob/main/AloPatra-source%20iOS.zip) (not on the App Store; you build it once and sideload it)
 
