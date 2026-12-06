@@ -1,6 +1,6 @@
 # AloPatra (আলোপত্র)
 
-A calm, green PDF reader and editor for Windows, Android, iPad and iPhone. *আলো* is light, *পত্র* is page.
+A calm, green PDF reader and editor for Windows, Android, iOS. *আলো* is light, *পত্র* is page.
 
 Everything runs on your device. Files are never uploaded, and text recognition works offline.
 
@@ -9,7 +9,7 @@ Everything runs on your device. Files are never uploaded, and text recognition w
   <img src="docs/windows-dark.png" width="48%" alt="AloPatra on Windows, dark theme">
 </p>
 <p align="center">
-  <img src="docs/ipad.png" width="62%" alt="AloPatra on iPad">
+  <img src="docs/iOS.png" width="62%" alt="AloPatra on iOS">
   <img src="docs/phone.png" width="22%" alt="AloPatra on a phone">
 </p>
 
@@ -29,8 +29,7 @@ Markup is saved inside the PDF, so other readers show it too, and AloPatra can s
 |---|---|---|
 | Windows 11 | `main.js`, `build/` | Most tested. Tested in Electron on Linux; the installer has not been run on Windows by the author yet. |
 | Android 8+ | `android/` | The web layer is tested in a phone-sized browser. The Java shell has not been run on a device. |
-| iPad / iPhone (web app) | `ipad/` | Tested in an iPad-sized browser. Not tried in Safari on a real device. |
-| iPad / iPhone (native app) | `ios/` | Not compiled yet. Builds in the cloud through GitHub Actions. |
+| iOS | `ios/` | Not compiled yet. Builds in the cloud through GitHub Actions. |
 
 Known gaps: editing existing PDF text, Office conversion, certificate signatures, cloud sync. Bangla text recognition is not perfect. Printing and read-aloud audio are untested on real hardware.
 
@@ -51,9 +50,7 @@ All platforms share the code in `app/`. First run `npm install` and `npm run ven
 
 The script creates its own signing key the first time (`android/alopatra.keystore`). Keep that file private and backed up, because an update only installs over an older version if it is signed with the same key. It is excluded from git.
 
-**iPad web app**
 
-    bash ipad/build.sh         # writes ipad/out/site
 
 Upload that folder to any HTTPS host, open it in Safari, then Share, Add to Home Screen.
 
