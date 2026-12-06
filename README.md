@@ -14,11 +14,11 @@ Everything runs on your device. Files are never uploaded, and text recognition w
 </p>
 
 ## Download
-- **Windows 11:** [AloPatra-Setup.exe](https://github.com/LogicForgeSys/AloPatra/releases/latest/download/AloPatra-Setup.exe)
-- **Android:** [AloPatra.apk](https://github.com/LogicForgeSys/AloPatra/releases/latest/download/AloPatra.apk) (allow "install unknown apps" when asked)
+- **Windows 11:** [part 1 of 2](AloPatra-Windows-installer-1of2.zip?raw=true) and [part 2 of 2](AloPatra-Windows-installer-2of2.zip?raw=true). Unzip both into one folder, then double-click `Install-AloPatra-v101.bat`. It joins the parts, checks them and starts the installer.
+- **Android:** [AloPatra Android zip](AloPatra-source%20Android.zip?raw=true). Unzip it, then open `AloPatra.apk` on your phone (allow "install unknown apps" when asked).
 - **iPhone and iPad:** not on the App Store. Use the [web app](ipad/) (host it over HTTPS, then Safari > Share > Add to Home Screen) or the [native app build guide](ios/README.txt)
 
-All files are on the [Releases page](https://github.com/LogicForgeSys/AloPatra/releases/latest). These are early builds, so please report problems under Issues.
+These are early builds, so please report problems under Issues.
 
 ## Features
 - **Mark up:** highlight, underline, strike through, pen, shapes, text boxes, notes, stamps, images
