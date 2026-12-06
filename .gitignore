@@ -1,0 +1,16 @@
+node_modules/
+app/vendor/
+dist/
+android/out/
+ipad/out/
+ios/www/
+ios/build/
+ios/Payload/
+ios/*.xcodeproj/
+ios/Info.plist
+ios/build.log
+ios/*.ipa
+
+android/alopatra.keystore
+*.keystore
+*.jks
